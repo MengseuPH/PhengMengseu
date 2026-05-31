@@ -1,5 +1,3 @@
-# PhengMengseu
-
 # Hi, I'm Pheng Mengseu 👋
 
 🎓 Electronics Engineering Student
